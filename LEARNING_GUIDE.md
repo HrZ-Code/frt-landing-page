@@ -2,7 +2,6 @@
 
 **Versão:** 1.0.0  
 **Data:** Novembro 2025  
-**Autor:** Manus AI  
 **Objetivo:** Ensinar como refazer e estender o projeto do zero
 
 ---
@@ -760,5 +759,4 @@ Após completar este guia, você pode:
 
 ---
 
-**Última Atualização:** Novembro 2025  
-**Mantido por:** Manus AI
+**Última Atualização:** Novembro 2025

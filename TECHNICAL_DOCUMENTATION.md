@@ -2,7 +2,6 @@
 
 **Versão:** 1.0.0  
 **Data:** Novembro 2025  
-**Autor:** Manus AI  
 **Status:** Produção
 
 ---
@@ -515,5 +514,4 @@ pnpm check
 
 ---
 
-**Última Atualização:** Novembro 2025  
-**Mantido por:** Manus AI
+**Última Atualização:** Novembro 2025
